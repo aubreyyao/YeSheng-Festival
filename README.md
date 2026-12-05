@@ -31,7 +31,7 @@ This Android APK targets **PICO 4 Ultra with hand tracking**. Compatibility with
 1. Download `YeSheng-Festival-English.apk` from the link above.
 2. Transfer it to the headset and install using its file manager. Alternatively, use `adb install -r YeSheng-Festival-English.apk` on a computer configured for Android debugging.
 3. Open **Ye Sheng - Festival EN** and enable hand tracking. Sit comfortably and keep enough space to move your hands.
-4. Adjust the subtitle frame if desired. Pinch and lift the book cover to begin.
+4. Adjust the subtitle frame if desired. Pinch your thumb and forefinger once to open the book. You can release immediately. When Ye Sheng appears on the right-hand page, pinch and hold to lift him.
 5. When a warm light appears, pinch Ye Sheng to lift him, carry him into the light, and release to place him.
 6. After the credits, point at the exit label **退出观看** and pinch to exit.
 
