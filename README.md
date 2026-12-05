@@ -4,11 +4,19 @@
 
 [Download the latest English festival APK](https://github.com/aubreyyao/YeSheng-Festival/releases/latest/download/YeSheng-Festival-English.apk) · [All releases](https://github.com/aubreyyao/YeSheng-Festival/releases)
 
+[Watch the full playthrough on FilmFreeway (submitted festivals only)](https://filmfreeway.com/YeSheng)
+
 ![The staircase of books in Ye Sheng](https://raw.githubusercontent.com/aubreyyao/YeSheng-PICO/main/the-staircase-of-books.jpg)
 
 ## The experience
 
 A six-act interactive shadow theatre adapted from Pu Songling’s *Strange Tales from a Chinese Studio*. Open a book, lift a paper scholar from its pages, and carry him between miniature theatres in a courtyard. The hand-drawn, jointed figures draw on Shaanxi shadow puppetry. A seated playthrough takes about ten minutes.
+
+## Festival screener
+
+The December 2026 jury cut follows a complete playthrough from the opening book to the end credits. The camera looks slightly down onto the miniature stages so viewers can follow the puppeteer’s gestures and read the Chinese and English subtitles. The 4K master is 3840 × 2160 and runs 9 min 39 sec.
+
+To watch, sign in to FilmFreeway with the festival account that received *Ye Sheng* and open the project player.
 
 ## English subtitles
 
