@@ -1,6 +1,6 @@
 # Ye Sheng · 叶生
 
-**Festival edition 2.0 · English in-game captions and interaction prompts**
+**Festival edition 2.0.6 · English in-game captions and interaction prompts**
 
 [Download the latest festival APK](https://github.com/aubreyyao/YeSheng-Festival/releases/latest/download/YeSheng-Festival-English.apk) · [All releases](https://github.com/aubreyyao/YeSheng-Festival/releases) · [FilmFreeway project for invited festivals](https://filmfreeway.com/projects/4517421)
 
@@ -22,7 +22,7 @@ The story, interaction prompts and credits are subtitled in English inside the e
 
 1. Download `YeSheng-Festival-English.apk`. Open it in the file manager to install, or run `adb install -r YeSheng-Festival-English.apk` on a computer configured for Android debugging.
 2. Open **Ye Sheng - Festival EN** and enable hand tracking.
-3. Pinch once to open the book. When Ye Sheng appears on the right-hand page, pinch and hold to lift him.
+3. Pinch and turn the cover to open the book. When Ye Sheng appears on the right-hand page, pinch and hold to lift him.
 4. At the broken stair and the sickbed, follow the hand demonstration. Carry Ye Sheng into the light and release him.
 5. After the credits, the open book returns. Pinch to close it and exit.
 
@@ -30,9 +30,9 @@ The festival edition installs separately from the Chinese edition.
 
 ## Package
 
-Version 2.0 (build 20), December 7, 2026. File size 452,622,376 bytes.
+Version 2.0.6 (build 26), December 7, 2026. File size 452,630,568 bytes.
 
-SHA-256 `6f9a883e07f231a70ef787df8d45d8726ad7be89568f834d60ce105ebee2a0cc`
+SHA-256 `9ca42cbb25e4ffcdcaede8323eeb2a8337bd6bf32ec57af00d1a8465e4358423`
 
 ## Credits
 
