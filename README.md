@@ -1,10 +1,8 @@
 # Ye Sheng · 叶生
 
-**Festival edition — English subtitles inside the VR experience**
+**Festival edition 2.0 · English in-game captions and interaction prompts**
 
-[Download the latest English festival APK](https://github.com/aubreyyao/YeSheng-Festival/releases/latest/download/YeSheng-Festival-English.apk) · [All releases](https://github.com/aubreyyao/YeSheng-Festival/releases)
-
-[Watch the full playthrough on FilmFreeway (submitted festivals only)](https://filmfreeway.com/YeSheng)
+[Download the latest festival APK](https://github.com/aubreyyao/YeSheng-Festival/releases/latest/download/YeSheng-Festival-English.apk) · [All releases](https://github.com/aubreyyao/YeSheng-Festival/releases) · [FilmFreeway project for invited festivals](https://filmfreeway.com/projects/4517421)
 
 ![The staircase of books in Ye Sheng](https://raw.githubusercontent.com/aubreyyao/YeSheng-PICO/main/the-staircase-of-books.jpg)
 
@@ -14,28 +12,27 @@ A six-act interactive shadow theatre adapted from Pu Songling’s *Strange Tales
 
 ## Festival screener
 
-The December 2026 jury cut follows a complete playthrough from the opening book to the end credits. The camera looks slightly down onto the miniature stages so viewers can follow the puppeteer’s gestures and read the Chinese and English subtitles. The 4K master is 3840 × 2160 and runs 9 min 39 sec.
-
-To watch, sign in to FilmFreeway with the festival account that received *Ye Sheng* and open the project player.
+The 4K playthrough follows the performance from the opening gesture demonstration through the final closing of the book. The camera faces the stages nearly straight on. Festivals that received the project can access the screener through their FilmFreeway submission.
 
 ## English subtitles
 
-English story captions, instructions and credits are built into this edition. They follow the live story cues and player interactions. The original Chinese literary inscriptions remain within the scenery. No external subtitle file or video player is needed.
-
-The subtitle frame resembles a small paper scroll. **Pinch its edge, move it to a comfortable position, and release.** It stays there through scene changes for the current session. The opening frame explains this gesture. Pinching the middle of the text does not grab the frame.
+The story, interaction prompts and credits are subtitled in English inside the experience. The original Chinese literary inscriptions remain in the scenery. At the opening, a translucent hand demonstrates how to move the subtitle frame. **Point at the frame edge from a comfortable distance, pinch and hold, move your hand, then release.** The frame stays where you leave it through the changes of scene.
 
 ## Install and play
 
-This Android APK targets **PICO 4 Ultra with hand tracking**. Compatibility with other headsets has not been verified.
+1. Download `YeSheng-Festival-English.apk`. Open it in the file manager to install, or run `adb install -r YeSheng-Festival-English.apk` on a computer configured for Android debugging.
+2. Open **Ye Sheng - Festival EN** and enable hand tracking.
+3. Pinch once to open the book. When Ye Sheng appears on the right-hand page, pinch and hold to lift him.
+4. At the broken stair and the sickbed, follow the hand demonstration. Carry Ye Sheng into the light and release him.
+5. After the credits, the open book returns. Pinch to close it and exit.
 
-1. Download `YeSheng-Festival-English.apk` from the link above.
-2. Transfer it to the headset and install using its file manager. Alternatively, use `adb install -r YeSheng-Festival-English.apk` on a computer configured for Android debugging.
-3. Open **Ye Sheng - Festival EN** and enable hand tracking. Sit comfortably and keep enough space to move your hands.
-4. Adjust the subtitle frame if desired. Pinch your thumb and forefinger once to open the book. You can release immediately. When Ye Sheng appears on the right-hand page, pinch and hold to lift him.
-5. When a warm light appears, pinch Ye Sheng to lift him, carry him into the light, and release to place him.
-6. After the credits, point at the exit label **退出观看** and pinch to exit.
+The festival edition installs separately from the Chinese edition.
 
-The festival edition installs as a separate application and can coexist with the Chinese edition.
+## Package
+
+Version 2.0 (build 20), December 7, 2026. File size 452,622,376 bytes.
+
+SHA-256 `6f9a883e07f231a70ef787df8d45d8726ad7be89568f834d60ce105ebee2a0cc`
 
 ## Credits
 
@@ -43,4 +40,4 @@ The festival edition installs as a separate application and can coexist with the
 **Art and Design** — Chenxi Yang and Yuchen Yao  
 **Original Story** — Pu Songling
 
-This repository distributes the playable festival build and viewing instructions. Artwork and project materials remain the property of their creators.
+Artwork and project materials remain the property of their creators.
