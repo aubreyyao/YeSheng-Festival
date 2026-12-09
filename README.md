@@ -1,10 +1,14 @@
 # Ye Sheng · 叶生
 
-**Festival edition 2.0.6 · English in-game captions and interaction prompts**
+**Festival edition 2.0.7 · English in-game captions and interaction prompts**
 
 [Download the latest festival APK](https://github.com/aubreyyao/YeSheng-Festival/releases/latest/download/YeSheng-Festival-English.apk) · [All releases](https://github.com/aubreyyao/YeSheng-Festival/releases) · [FilmFreeway project for invited festivals](https://filmfreeway.com/projects/4517421)
 
 ![The staircase of books in Ye Sheng](https://raw.githubusercontent.com/aubreyyao/YeSheng-PICO/main/the-staircase-of-books.jpg)
+
+## Version 2.0.7
+
+Disabled the default mobile virtual joysticks to clear the two translucent circles from the lower field of view.
 
 ## The experience
 
@@ -30,9 +34,9 @@ The festival edition installs separately from the Chinese edition.
 
 ## Package
 
-Version 2.0.6 (build 26), December 7, 2026. File size 452,630,568 bytes.
+Version 2.0.7 (build 27), December 9, 2026. File size 453,290,024 bytes.
 
-SHA-256 `9ca42cbb25e4ffcdcaede8323eeb2a8337bd6bf32ec57af00d1a8465e4358423`
+SHA-256 `4d082a8d3e6f53be434474020e3a126337f2f9c8605b4ed5eca225948c98a168`
 
 ## Credits
 
